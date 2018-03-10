@@ -16,4 +16,6 @@ Once it's done you have to write next lines to your ```pom.xml```:
         </dependency>
     </dependencies>
 ```
-As you can see in this lines there are NO version specified. You can get information about latest release version from the main page of the project. 
+As you can see in this lines there are NO version specified. You can get information about latest release version from the main page of the project.
+
+All functionality is placed in package ```com.nntu.*```
